@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
   text-align: center;
+  font-family: "Roboto", sans-serif;
 }
 a {
   color: #fff;
@@ -18,4 +19,10 @@ button {
 }
 img {
   width: 100%;
+}
+ul, ol {
+  list-style-type: none;
+}
+header, #hero, footer {
+  background-color: #1F2937;
 }
