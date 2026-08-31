@@ -6,7 +6,6 @@
   font-family: "Roboto", sans-serif;
 }
 a {
-  color: #fff;
   text-decoration: none;
 }
 button {
@@ -25,4 +24,26 @@ ul, ol {
 }
 header, #hero, footer {
   background-color: #1F2937;
+}
+
+header {
+  padding: 20px 0;
+}
+.headerWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo a {
+  font-size: 24px;
+  color: #F9FAF8;
+  font-weight: 800;
+}
+nav ul {
+  display: flex;
+  justify-content: end;
+  gap: 30px;
+}
+nav ul li a{
+  color: #E5E7EB;
 }
