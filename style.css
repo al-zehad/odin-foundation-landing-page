@@ -142,3 +142,10 @@ nav ul li a{
   color: #fff;
   padding: 5px 20px;
 }
+
+footer {
+  padding: 20px 0;
+  text-align: center;
+  color: #F9FAF8;
+  font-size: 14px;
+}
