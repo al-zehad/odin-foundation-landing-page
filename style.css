@@ -118,3 +118,27 @@ nav ul li a{
   font-weight: 700;
   font-size: 18px;
 }
+
+#cta {
+  margin: 70px 0;
+  color: #fff;
+}
+.ctaWrapper {
+  background-color: #3882F6;
+  border-radius: 5px;
+}
+.cta-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+}
+.cta-btn button {
+  background: transparent;
+  border: 1px solid #fff;
+  border-radius: 3px;
+  color: #fff;
+  padding: 5px 20px;
+}
